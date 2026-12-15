@@ -12,6 +12,9 @@ Technologies: HTML, CSS, JavaScript.
 
 Screenshots
 
+![Desktop version](summer-escape-desktop.jpg)
+![Desktop version](summer-escape-mobile.jpg)
+
 Desktop and mobile versions of the order form.
 
 Sumi Studio
@@ -26,6 +29,10 @@ Technologies: WordPress, Elementor, CSS, JavaScript, SVG.
 - Testing and refinement of visual results.
 
 Screenshots
+
+![Desktop version](sumi-studio-animation.jpg)
+![Desktop version](sumi-studio-mask.jpg)
+![Desktop version](sumi-studio-mask-code.jpg)
 
 Hero section, Concept section and SVG mask code.
 
